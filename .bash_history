@@ -80,3 +80,8 @@ vi text2
 cat text
 cat text2
 celar
+clear
+git push origin main
+sudo -i
+ls
+sudo su
